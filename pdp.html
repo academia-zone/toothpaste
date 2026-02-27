@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sonic PRO Toothbrush | ORAL MAX</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="announcement-bar">Free delivery on Orders over Rs 1499</div>
+
+    <header id="main-header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">ORAL MAX</a>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="products.html">Shop All</a>
+                <a href="pdp.html" class="text-primary">Sonic PRO</a>
+                <a href="#nano">Nano Brush</a>
+                <a href="about.html">About Us</a>
+                <a href="faqs.html">FAQs</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="header-tools">
+                <select aria-label="Language Toggle" class="language-toggle">
+                    <option value="en">English</option>
+                    <option value="ur">اردو</option>
+                </select>
+                <span class="currency">PKR (Rs.)</span>
+                <button class="icon-btn" aria-label="Search"><i class="fas fa-search"></i></button>
+                <button class="icon-btn" aria-label="Account"><i class="far fa-user"></i></button>
+                <a href="#" class="icon-btn" aria-label="Cart">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-badge">2</span>
+                </a>
+                <button class="hamburger" id="menu-btn"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+        <button class="close-menu icon-btn" id="close-menu-btn"><i class="fas fa-times"></i></button>
+        <nav class="mobile-nav-links">
+            <a href="index.html">Home</a>
+            <a href="products.html">Shop All</a>
+            <a href="pdp.html">Sonic PRO</a>
+            <a href="#nano">Nano Brush</a>
+            <a href="about.html">About Us</a>
+            <a href="faqs.html">FAQs</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </div>
+
+    <section class="container section-padding pdp-grid">
+        <!-- Media Column -->
+        <div class="pdp-media">
+            <div class="main-image">
+                <img src="https://images.unsplash.com/photo-1629198725804-00d368e7ec07?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+                    alt="Sonic PRO Toothbrush" id="main-product-img">
+            </div>
+            <div class="thumbnails">
+                <div class="thumbnail active"
+                    onclick="changeImage('https://images.unsplash.com/photo-1629198725804-00d368e7ec07?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80')">
+                    <img src="https://images.unsplash.com/photo-1629198725804-00d368e7ec07?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80"
+                        alt="Thumb 1">
+                </div>
+                <div class="thumbnail"
+                    onclick="changeImage('https://images.unsplash.com/photo-1551024739-78e9d60c45ca?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80')">
+                    <img src="https://images.unsplash.com/photo-1551024739-78e9d60c45ca?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80"
+                        alt="Thumb 2">
+                </div>
+                <div class="thumbnail"
+                    onclick="changeImage('https://images.unsplash.com/photo-1584820927508-ea2442bf5072?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80')">
+                    <img src="https://images.unsplash.com/photo-1584820927508-ea2442bf5072?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80"
+                        alt="Thumb 3">
+                </div>
+                <div class="thumbnail"
+                    onclick="changeImage('https://images.unsplash.com/photo-1559599189-ddbcbc948aff?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80')">
+                    <img src="https://images.unsplash.com/photo-1559599189-ddbcbc948aff?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80"
+                        alt="Thumb 4">
+                </div>
+            </div>
+        </div>
+
+        <!-- Details Column -->
+        <div class="pdp-details">
+            <h1 class="pdp-title">ORAL MAX - Sonic PRO Toothbrush</h1>
+
+            <div class="pdp-rating" onclick="document.getElementById('reviews').scrollIntoView({behavior: 'smooth'})">
+                <div class="text-star text-lg">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                        class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <span class="font-semibold">4.8</span>
+                <span class="text-secondary">(99 Reviews)</span>
+            </div>
+
+            <div class="pdp-price">
+                <span class="price-sale" style="font-size: 2rem;">Rs. 4,999</span>
+                <span class="price-old" style="font-size: 1.25rem;">Rs. 10,000</span>
+                <span class="badge badge-sale" style="position: static; padding: 0.5rem 1rem;">Save 50%</span>
+            </div>
+
+            <div class="quantity-selector">
+                <button class="quantity-btn" onclick="decreaseQty()">-</button>
+                <input type="number" id="qty-input" value="1" min="1" class="quantity-input" aria-label="Quantity">
+                <button class="quantity-btn" onclick="increaseQty()">+</button>
+            </div>
+
+            <div class="pdp-actions">
+                <button class="btn btn-primary btn-large">Add to Cart - Rs. 4,999</button>
+                <button class="btn btn-outline btn-large">Buy it now</button>
+            </div>
+
+            <!-- Accordions -->
+            <div class="accordion">
+                <div class="accordion-item">
+                    <button class="accordion-header" onclick="toggleAccordion(this)">
+                        Features & Benefits
+                        <i class="fas fa-chevron-down text-sm"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <ul
+                            style="list-style: disc; margin-left: 1.5rem; display: flex; flex-direction: column; gap: 0.5rem;">
+                            <li>Advanced sonice technology cleans deep between teeth.</li>
+                            <li>Up to 40,000 brush strokes per minute.</li>
+                            <li>5 smart brushing modes for all sensitivity levels.</li>
+                            <li>Waterproof IPX7 design, safe in the shower.</li>
+                            <li>30-day battery life on a single charge.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header" onclick="toggleAccordion(this)">
+                        How to Use
+                        <i class="fas fa-chevron-down text-sm"></i>
+                    </button>
+                    <div class="accordion-content">
+                        Apply a pea-sized amount of toothpaste. Place the brush head against your teeth at a slight
+                        angle. Turn on and slowly glide across each tooth. The 2-minute smart timer will guide you.
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header" onclick="toggleAccordion(this)">
+                        Shipping & Returns
+                        <i class="fas fa-chevron-down text-sm"></i>
+                    </button>
+                    <div class="accordion-content">
+                        Free shipping across Pakistan on orders over Rs 1499. Delivery within 2-4 business days. We
+                        offer a 30-day money-back guarantee if you're not completely satisfied.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Detailed Reviews Section -->
+    <section class="container section-padding" id="reviews">
+        <div style="max-width: 800px; margin: 0 auto;">
+            <h2 class="text-3xl font-bold text-center mb-8">Real Reviews from Real Smiles.</h2>
+
+            <!-- Summary Block -->
+            <div
+                class="flex flex-col md:flex-row justify-between items-center gap-8 mb-12 p-8 bg-secondary rounded-2xl">
+                <div class="text-center">
+                    <div class="text-5xl font-bold mb-2">4.8</div>
+                    <div class="text-star text-lg mb-2">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="text-secondary text-sm">Based on 99 reviews</p>
+                </div>
+                <div class="flex-1 w-full" style="max-width: 400px;">
+                    <!-- Progress bar layout -->
+                    <div class="flex items-center gap-4 mb-2">
+                        <span class="text-sm font-semibold">5 Stars</span>
+                        <div style="flex: 1; height: 8px; background: #E5E7EB; border-radius: 4px;">
+                            <div style="width: 85%; height: 100%; background: var(--accent-star); border-radius: 4px;">
+                            </div>
+                        </div>
+                        <span class="text-sm text-secondary w-8 text-right">85</span>
+                    </div>
+                    <div class="flex items-center gap-4 mb-2">
+                        <span class="text-sm font-semibold">4 Stars</span>
+                        <div style="flex: 1; height: 8px; background: #E5E7EB; border-radius: 4px;">
+                            <div style="width: 10%; height: 100%; background: var(--accent-star); border-radius: 4px;">
+                            </div>
+                        </div>
+                        <span class="text-sm text-secondary w-8 text-right">10</span>
+                    </div>
+                    <div class="flex items-center gap-4 mb-2">
+                        <span class="text-sm font-semibold">3 Stars</span>
+                        <div style="flex: 1; height: 8px; background: #E5E7EB; border-radius: 4px;">
+                            <div style="width: 3%; height: 100%; background: var(--accent-star); border-radius: 4px;">
+                            </div>
+                        </div>
+                        <span class="text-sm text-secondary w-8 text-right">3</span>
+                    </div>
+                    <div class="flex items-center gap-4 mb-2">
+                        <span class="text-sm font-semibold">2 Stars</span>
+                        <div style="flex: 1; height: 8px; background: #E5E7EB; border-radius: 4px;">
+                            <div style="width: 1%; height: 100%; background: var(--accent-star); border-radius: 4px;">
+                            </div>
+                        </div>
+                        <span class="text-sm text-secondary w-8 text-right">1</span>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <span class="text-sm font-semibold">1 Star</span>
+                        <div style="flex: 1; height: 8px; background: #E5E7EB; border-radius: 4px;">
+                            <div style="width: 0%; height: 100%; background: var(--accent-star); border-radius: 4px;">
+                            </div>
+                        </div>
+                        <span class="text-sm text-secondary w-8 text-right">0</span>
+                    </div>
+                </div>
+                <div>
+                    <button class="btn btn-primary" style="white-space: nowrap;">Write a Review</button>
+                </div>
+            </div>
+
+            <!-- Filters -->
+            <div class="flex justify-between items-center mb-8 border-b pb-4 border-light">
+                <h3 class="font-bold text-lg">99 Reviews</h3>
+                <select class="form-input" style="width: 200px;">
+                    <option>Sort by: Most Recent</option>
+                    <option>Sort by: Highest Rating</option>
+                    <option>Sort by: Lowest Rating</option>
+                    <option>Sort by: With Pictures</option>
+                </select>
+            </div>
+
+            <!-- Reviews List -->
+            <div class="flex flex-col gap-8">
+                <!-- Review Card 1 -->
+                <div class="review-card">
+                    <div class="flex justify-between items-start mb-4">
+                        <div>
+                            <div class="text-star mb-1">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                    class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <h4 class="font-bold text-lg">Absolutely Incredible Quality</h4>
+                        </div>
+                        <span class="text-sm text-secondary">2 days ago</span>
+                    </div>
+                    <p class="text-secondary mb-4">"I've used manual toothbrushes all my life. Transitioning to the
+                        Sonic PRO was easy, and the clean feeling is unmatched. I won't ever go back!"</p>
+                    <div class="flex items-center gap-2">
+                        <p class="font-semibold">Rehan S.</p>
+                        <span class="verified-badge"><i class="fas fa-check-circle"></i> Verified Buyer</span>
+                    </div>
+                </div>
+
+                <!-- Review Card 2 -->
+                <div class="review-card">
+                    <div class="flex justify-between items-start mb-4">
+                        <div>
+                            <div class="text-star mb-1">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                    class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <h4 class="font-bold text-lg">Whiter Teeth in a Week</h4>
+                        </div>
+                        <span class="text-sm text-secondary">5 days ago</span>
+                    </div>
+                    <p class="text-secondary mb-4">"The different modes are super helpful. The polishing mode really
+                        works, I can see surface stains disappearing. Recommend to everyone."</p>
+                    <div class="flex items-center gap-2">
+                        <p class="font-semibold">Zainab S.</p>
+                        <span class="verified-badge"><i class="fas fa-check-circle"></i> Verified Buyer</span>
+                    </div>
+                </div>
+
+                <!-- Review Card 3 -->
+                <div class="review-card">
+                    <div class="flex justify-between items-start mb-4">
+                        <div>
+                            <div class="text-star mb-1">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                    class="fas fa-star"></i><i class="far fa-star"></i>
+                            </div>
+                            <h4 class="font-bold text-lg">Great value for money</h4>
+                        </div>
+                        <span class="text-sm text-secondary">1 week ago</span>
+                    </div>
+                    <p class="text-secondary mb-4">"Good packaging, fast delivery. The brush itself feels premium.
+                        Dropped 1 star because I wish it came with an extra brush head."</p>
+                    <div class="flex items-center gap-2">
+                        <p class="font-semibold">Ahmed M.</p>
+                        <span class="verified-badge"><i class="fas fa-check-circle"></i> Verified Buyer</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Minimal Footer -->
+    <footer style="padding-top: 2rem;">
+        <div class="container footer-bottom">
+            <p>Copyright &copy; 2026, ORAL MAX.</p>
+            <div class="payment-icons">
+                <i class="fab fa-cc-visa"></i>
+                <i class="fab fa-cc-mastercard"></i>
+                <span style="font-size: 0.875rem; font-weight: 700;">EasyPaisa</span>
+                <span style="font-size: 0.875rem; font-weight: 700;">JazzCash</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

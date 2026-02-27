@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop All Products | ORAL MAX</title>
+    <meta name="description" content="Shop all 14 clinical-grade oral care products from ORAL MAX.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Header Inclusion (Simulated) -->
+    <header id="main-header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">ORAL MAX</a>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="products.html" class="text-primary">Shop All</a>
+                <a href="pdp.html">Sonic PRO</a>
+                <a href="#nano">Nano Brush</a>
+                <a href="about.html">About Us</a>
+                <a href="faqs.html">FAQs</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="header-tools">
+                <select aria-label="Language Toggle" class="language-toggle">
+                    <option value="en">English</option>
+                    <option value="ur">اردو</option>
+                </select>
+                <span class="currency">PKR (Rs.)</span>
+                <button class="icon-btn" aria-label="Search"><i class="fas fa-search"></i></button>
+                <button class="icon-btn" aria-label="Account"><i class="far fa-user"></i></button>
+                <a href="#" class="icon-btn" aria-label="Cart">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-badge">2</span>
+                </a>
+                <button class="hamburger" id="menu-btn"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+        <button class="close-menu icon-btn" id="close-menu-btn"><i class="fas fa-times"></i></button>
+        <nav class="mobile-nav-links">
+            <a href="index.html">Home</a>
+            <a href="products.html">Shop All</a>
+            <a href="pdp.html">Sonic PRO</a>
+            <a href="#nano">Nano Brush</a>
+            <a href="about.html">About Us</a>
+            <a href="faqs.html">FAQs</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </div>
+
+    <div class="page-header">
+        <h1 class="text-4xl font-bold mb-2">Shop All Products</h1>
+        <p class="text-secondary">14 products</p>
+    </div>
+
+    <section class="container section-padding">
+        <div class="collection-layout">
+            <!-- Sidebar Filters -->
+            <aside class="filters-sidebar">
+                <div class="filter-group">
+                    <h3 class="filter-title">Availability</h3>
+                    <div class="filter-options">
+                        <label><input type="checkbox" checked> In Stock (13)</label>
+                        <label><input type="checkbox"> Out of Stock (1)</label>
+                    </div>
+                </div>
+                <div class="filter-group">
+                    <h3 class="filter-title">Price Range</h3>
+                    <div style="display: flex; gap: 1rem; align-items: center;">
+                        <input type="number" placeholder="Rs 0" class="form-input" style="padding: 0.5rem;" min="0">
+                        <span>to</span>
+                        <input type="number" placeholder="Rs 10,000" class="form-input" style="padding: 0.5rem;"
+                            min="0">
+                    </div>
+                </div>
+                <div class="filter-group" style="border: none;">
+                    <h3 class="filter-title">Sort By</h3>
+                    <select class="form-input">
+                        <option>Featured</option>
+                        <option>Best Selling</option>
+                        <option>Alphabetically A-Z</option>
+                        <option>Alphabetically Z-A</option>
+                        <option>Price: Low to High</option>
+                        <option>Price: High to Low</option>
+                        <option>Date: Old to New</option>
+                        <option>Date: New to Old</option>
+                    </select>
+                </div>
+            </aside>
+
+            <!-- Products Grid -->
+            <div class="product-grid">
+                <!-- Products will be generated dynamically by script.js to keep HTML clean -->
+                <div id="product-list" style="display: contents;"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Minimal Footer -->
+    <footer>
+        <div class="container footer-bottom">
+            <p>Copyright &copy; 2026, ORAL MAX.</p>
+            <div class="payment-icons">
+                <i class="fab fa-cc-visa"></i>
+                <i class="fab fa-cc-mastercard"></i>
+                <span style="font-size: 0.875rem; font-weight: 700;">EasyPaisa</span>
+                <span style="font-size: 0.875rem; font-weight: 700;">JazzCash</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
